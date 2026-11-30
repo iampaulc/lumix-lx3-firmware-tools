@@ -1,0 +1,66 @@
+[
+  {
+    "index": 0,
+    "name": "boot",
+    "fileOffsetHex": "0x600",
+    "size": 16384,
+    "flashAddrHex": "0x00000000",
+    "file": "00_boot.bin"
+  },
+  {
+    "index": 1,
+    "name": "program",
+    "fileOffsetHex": "0x4600",
+    "size": 2883584,
+    "flashAddrHex": "0x00010000",
+    "file": "01_program.bin"
+  },
+  {
+    "index": 2,
+    "name": "eep_ow_a",
+    "fileOffsetHex": "0x2c4600",
+    "size": 8192,
+    "flashAddrHex": "0x00300000",
+    "file": "02_eep_ow_a.bin"
+  },
+  {
+    "index": 3,
+    "name": "eep_ow_b",
+    "fileOffsetHex": "0x2c6600",
+    "size": 8192,
+    "flashAddrHex": "0x00304000",
+    "file": "03_eep_ow_b.bin"
+  },
+  {
+    "index": 4,
+    "name": "eep_adj",
+    "fileOffsetHex": "0x2c8600",
+    "size": 12288,
+    "flashAddrHex": "0x00308000",
+    "file": "04_eep_adj.bin"
+  },
+  {
+    "index": 5,
+    "name": "eep_fixx",
+    "fileOffsetHex": "0x2cb600",
+    "size": 20480,
+    "flashAddrHex": "0x0030b000",
+    "file": "05_eep_fixx.bin"
+  },
+  {
+    "index": 6,
+    "name": "osdover",
+    "fileOffsetHex": "0x2d0600",
+    "size": 1572864,
+    "flashAddrHex": "0x00320000",
+    "file": "06_osdover.bin"
+  },
+  {
+    "index": 7,
+    "name": "osddata",
+    "fileOffsetHex": "0x450600",
+    "size": 1572864,
+    "flashAddrHex": "0x004a0000",
+    "file": "07_osddata.bin"
+  }
+]
